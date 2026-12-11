@@ -173,12 +173,13 @@
       document.getElementById('currentTime').textContent = `Horário atual: ${timeString}`;
     }
 
-    function isMaintenanceTime() {
-      const now = new Date();
-      const hour = now.getHours();
-      // Horário de manutenção: 21h às 9h (21:00 - 08:59)
-      return hour >= 23 || hour < 7;
-    }
+	function isMaintenanceTime() {
+	  const now = new Date();
+	  const hour = now.getHours();
+	  const minute = now.getMinutes();
+	  // Horário de manutenção: 23h20 às 07h00 (23:20 - 06:59)
+	  return (hour === 23 && minute >= 20) || hour < 7;
+	}
 
     function handleRedirect() {
       // Verifica se está no horário de manutenção

@@ -7,7 +7,7 @@
 
   const PAIRS_COUNT = 6;
   const FLIP_BACK_DELAY = 950;
-  const MEMORIZE_DURATION = 10000; // 10s de pré-visualização
+  const MEMORIZE_DURATION = 30000; // 30s de pré-visualização
   const DATA_URL = "dicas_ingles.txt";
   const SOUND_STORAGE_KEY = "emg-sound-enabled";
   const BEST_STORAGE_KEY = "emg-best-attempts";
