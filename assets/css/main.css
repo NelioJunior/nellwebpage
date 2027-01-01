@@ -2803,6 +2803,15 @@ section {
   color: #fff;
 }
 
+.footer .copyright a {
+  color: #fff;
+  text-decoration: underline; /* opcional */
+}
+
+.footer .copyright a:hover {
+  color: #87b5de;
+}
+
 .swiper-slide::before {
   content: '';
   position: absolute;
