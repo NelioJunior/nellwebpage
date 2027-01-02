@@ -2791,6 +2791,7 @@ section {
 
 .footer .copyright {
   text-align: center;
+  margin-left: 100px;	
 }
 
 .footer .credits {
@@ -2810,6 +2811,11 @@ section {
 
 .footer .copyright a:hover {
   color: #87b5de;
+}
+
+.footer .transparency-policy a {
+  color: #fff;
+  text-decoration: underline; /* opcional */
 }
 
 .swiper-slide::before {
