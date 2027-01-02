@@ -2804,10 +2804,18 @@ section {
   color: #fff;
 }
 
+.footer .copyright {
+    width: 100%;
+    text-align: center;
+    margin: 8px auto 0;
+}
+
+/* 
 .footer .copyright a {
   color: #fff;
   text-decoration: underline; /* opcional */
 }
+*/
 
 .footer .copyright a:hover {
   color: #87b5de;
